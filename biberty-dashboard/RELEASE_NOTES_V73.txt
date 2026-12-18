@@ -1,0 +1,7 @@
+Version 73 — Copy-first Instagram links and Content Performance beta
+
+- The Buzz, Hot Posts, and interactive report previews use only Copy link for Instagram posts. Native profile links remain unchanged. Print/PDF reports retain clickable URLs, since clipboard controls are not usable in a PDF.
+- Copy directly on the user click, with a synchronous selection-based copy attempt inside embedded dashboards, modern Clipboard API where available, and visible success feedback. If browser permissions prevent automatic copying, expose and select the exact URL for manual copying. No new tabs or alerts for post-copy actions.
+- Content Performance has a compact BETA badge in desktop navigation and the page title, a Beta suffix in the mobile navigation selector, and a short coverage disclaimer.
+- Other V72 styling, report gradients, and highlight categories are unchanged.
+- Validation: JS syntax and simulated iframe/standalone clipboard paths, blocked-permission fallback, and retry tested. Live Wix/browser permission behavior must be verified after deployment.
